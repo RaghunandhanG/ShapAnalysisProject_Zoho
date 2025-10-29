@@ -1,0 +1,10 @@
+typing
+fastapi
+joblib
+pandas
+numpy
+shap
+matplotlib
+uvicorn
+python-multipart
+ipython

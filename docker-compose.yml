@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  fastapi_app:
+    build:
+      context: ./fastapi_app
+    container_name: fastapi_app
+    ports:
+      - "8000:8000"
+    restart: always
+
+  servlet_app:
+    build:
+      context: ./servlet_app
+    container_name: servlet_app
+    ports:
+      - "8080:8080"
+    restart: always
